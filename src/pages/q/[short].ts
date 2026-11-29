@@ -29,7 +29,7 @@ redirects.set(
   'https://docs.google.com/forms/d/e/1FAIpQLSe2pEp42iojqynCy3Ar84wWABkGDzitjZWLmu7waOKqF9KbIg/viewform'
 );
 redirects.set('pwb', 'https://www.pwb.ngo/');
-redirects.set('bjc', 'https://docs.google.com/forms/d/e/1FAIpQLSfnPAVL2jyuCkQ-RXz8eVmrZkfya8MOuDbSn5z7JfCfwKlNmQ/viewform');
+redirects.set('meeting', 'https://docs.google.com/presentation/d/14Bc7QqdsehfBCFGTSaGrtujkUpgtjusPjJZBYcjlJZI/edit');
 redirects.set('exec', 'https://docs.google.com/forms/d/e/1FAIpQLSf17YLfbDSxsxQhQc9_EI8sQgclWecD5mR3xmKykH0FMH1dlw/viewform');
 redirects.set('stateoflumacs', 'https://docs.google.com/forms/d/e/1FAIpQLSdqNPm8_AQu61GMwcJ3p7owUx4fKdkx5IqfYBp4dDblD06bQA/viewform');
 
