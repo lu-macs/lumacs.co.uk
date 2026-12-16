@@ -31,7 +31,7 @@ redirects.set(
 redirects.set('pwb', 'https://www.pwb.ngo/');
 redirects.set('meeting', 'https://docs.google.com/presentation/d/14Bc7QqdsehfBCFGTSaGrtujkUpgtjusPjJZBYcjlJZI/edit');
 redirects.set('exec', 'https://docs.google.com/forms/d/e/1FAIpQLSf17YLfbDSxsxQhQc9_EI8sQgclWecD5mR3xmKykH0FMH1dlw/viewform');
-redirects.set('stateoflumacs', 'https://docs.google.com/forms/d/e/1FAIpQLSdqNPm8_AQu61GMwcJ3p7owUx4fKdkx5IqfYBp4dDblD06bQA/viewform');
+redirects.set('survey', 'https://docs.google.com/forms/d/e/1FAIpQLSfc0AonfWhXH5p3OzwsptuezpuMqJFQG6iTMQieVmLZLLMTQQ/viewform');
 
 export const GET: APIRoute = async ({
   params,
